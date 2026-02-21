@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"iter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"iter",
+  "parent":{
+    "name":"top-down-movement",
+    "path":"top-down-movement.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

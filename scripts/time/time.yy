@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"time",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"time",
+  "parent":{
+    "name":"top-down-movement",
+    "path":"top-down-movement.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
